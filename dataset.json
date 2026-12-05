@@ -1,11 +1,26 @@
 [
   {
-    "task": "Write a Python function that extracts the AWS region from an S3 bucket URL in the format 's3://bucket-name.region.amazonaws.com'. Return the region name as a string."
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "goal": "Build muscle mass",
+      "restrictions": "None"
+    }
   },
   {
-    "task": "Create a JSON object that represents an AWS IAM policy allowing read-only access to a specific S3 bucket named 'my-data-bucket'. Include the necessary Effect, Action, and Resource fields."
+    "prompt_inputs": {
+      "height": "165",
+      "weight": "58",
+      "goal": "Improve endurance for marathon training",
+      "restrictions": "Vegetarian"
+    }
   },
   {
-    "task": "Write a regex pattern that matches valid AWS IAM role names. Role names must start with a letter, contain only alphanumeric characters, hyphens, and underscores, and be between 1 and 64 characters long."
+    "prompt_inputs": {
+      "height": "188",
+      "weight": "82",
+      "goal": "Reduce body fat while maintaining strength",
+      "restrictions": "Gluten-free, dairy-free"
+    }
   }
 ]

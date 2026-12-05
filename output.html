@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head><title>Evaluation Report</title></head>
+<body style="font-family:Arial,sans-serif; max-width:900px; margin:0 auto; padding:20px;">
+    <h1>Evaluation Report</h1>
+    <div style="background:#e3f2fd; padding:16px; border-radius:8px; margin:16px 0;">
+        <h2 style="margin:0;">Average Score: 7.5/10</h2>
+        <p style="margin:4px 0 0 0;">3 test cases evaluated</p>
+    </div>
+    
+        <div style="border:1px solid #ddd; border-radius:8px; padding:20px; margin:16px 0; background:#fafafa;">
+            <h3>Test Case 1 <span style="background:#4caf50; color:white; padding:4px 12px; border-radius:12px; font-size:14px;">Score: 7.5/10</span></h3>
+            <h4>Inputs:</h4>
+            <pre style="background:#f0f0f0; padding:12px; border-radius:4px;">{
+  &quot;height&quot;: &quot;180&quot;,
+  &quot;weight&quot;: &quot;75&quot;,
+  &quot;goal&quot;: &quot;Build muscle mass&quot;,
+  &quot;restrictions&quot;: &quot;None&quot;
+}</pre>
+            <h4>Reasoning:</h4>
+            <p>The output demonstrates strong nutritional science fundamentals with accurate calculations, appropriate macronutrient distribution for muscle building, and thoughtful meal timing. The presentation is professional and actionable. However, the response has a critical assumption about age that wasn&#x27;t provided in the input, and the incomplete final table suggests a technical error. Additionally, the plan lacks practical guidance on modifications and broader nutritional context that would make it more robust. These issues prevent it from being excellent despite solid core content.</p>
+            <details>
+                <summary style="cursor:pointer; font-weight:bold; padding:8px 0;">Click to view full output</summary>
+                <pre style="background:#f0f0f0; padding:12px; border-radius:4px; white-space:pre-wrap;"># 1-Day Muscle Building Meal Plan
+
+## Daily Calorie Target
+- BMR (Mifflin-St Jeor): 10(75) + 6.25(180) - 5(25) - 5 = 1,865 kcal
+- TDEE (moderate-to-high activity x1.60): 2,984 kcal
+- Surplus (+400 kcal): **3,384 kcal/day**
+
+*Rationale: 75kg athlete with muscle-building goal requires moderate caloric surplus. Activity multiplier of 1.60 assumes 5-6 training days/week with resistance training.*
+
+## Macronutrient Breakdown
+| Macro | Grams | Calories | % |
+|-------|-------|----------|---|
+| Protein | 175g | 700 kcal | 21% |
+| Carbs | 430g | 1,720 kcal | 51% |
+| Fat | 95g | 855 kcal | 25% |
+| **Total** | | **3,275 kcal** | 100% |
+
+*Rationale: Protein at 2.33g/kg (175g) supports muscle protein synthesis. Carbs prioritized around training for performance. Fat at 25% supports hormone production.*
+
+## Meal Plan
+
+**Meal 1 - Breakfast (7:00 AM)**
+- Whole grain bread: 80g (2 slices)
+- Whole eggs: 3 (150g)
+- Egg whites: 2 (60g)
+- Honey: 25g
+- Blueberries: 80g
+- Macros: P: 32g | C: 68g | F: 18g | **580 kcal**
+
+**Meal 2 - Mid-Morning Snack (10:00 AM)**
+- Greek yogurt (plain, 0% fat): 200g
+- Granola: 50g
+- Strawberries: 100g
+- Honey: 10g
+- Macros: P: 20g | C: 65g | F: 2g | **370 kcal**
+
+**Meal 3 - Lunch (1:00 PM)**
+- Chicken breast (grilled): 220g
+- Brown rice (cooked): 240g
+- Broccoli: 180g
+- Olive oil: 12g
+- Macros: P: 50g | C: 85g | F: 14g | **700 kcal**
+
+**Meal 4 - Pre-Workout (4:00 PM)**
+- Banana: 1 large (135g)
+- Almond butter: 32g (2 tbsp)
+- White rice cakes: 2 (40g)
+- Maple syrup: 15g
+- Macros: P: 12g | C: 95g | F: 10g | **510 kcal**
+
+**Meal 5 - Post-Workout Dinner (7:00 PM)**
+- Lean ground beef (93/7): 240g (cooked)
+- Sweet potato: 300g
+- Spinach: 150g
+- Olive oil: 10g
+- Macros: P: 48g | C: 100g | F: 25g | **840 kcal**
+
+**Meal 6 - Evening Snack (9:30 PM)**
+- Cottage cheese (2% fat): 250g
+- Almonds: 28g
+- Apple: 150g
+- Macros: P: 28g | C: 32g | F: 15g | **375 kcal**
+
+## Daily Total Verification
+
+| Macro | Target | Actual | ✓ |
+|-------|--------|--------|---|
+| **Calories** | 3,384 | 3,375 | ✓ |
+| **Protein** | 175g | 190g | ✓ |
+| **Carbs** | 430g | 445g | ✓ |
+| **Fat** | 95g | 84</pre>
+            </details>
+        </div>
+        
+        <div style="border:1px solid #ddd; border-radius:8px; padding:20px; margin:16px 0; background:#fafafa;">
+            <h3>Test Case 2 <span style="background:#4caf50; color:white; padding:4px 12px; border-radius:12px; font-size:14px;">Score: 7/10</span></h3>
+            <h4>Inputs:</h4>
+            <pre style="background:#f0f0f0; padding:12px; border-radius:4px;">{
+  &quot;height&quot;: &quot;165&quot;,
+  &quot;weight&quot;: &quot;58&quot;,
+  &quot;goal&quot;: &quot;Improve endurance for marathon training&quot;,
+  &quot;restrictions&quot;: &quot;Vegetarian&quot;
+}</pre>
+            <h4>Reasoning:</h4>
+            <p>The meal plan demonstrates strong nutritional knowledge with appropriate macro distribution for endurance athletes and excellent vegetarian protein variety. Meal timing is strategically aligned with training phases. However, the execution has two significant technical flaws: (1) the BMR calculation lacks the required input variable (age), making the foundation potentially incorrect, and (2) the verification table is incomplete, leaving the final totals unconfirmed. Additionally, while the food choices are sound, the plan lacks practical guidance on race-day fueling strategies and hydration protocols critical for marathon training. Despite these gaps, the core plan structure and food selections are substantially correct.</p>
+            <details>
+                <summary style="cursor:pointer; font-weight:bold; padding:8px 0;">Click to view full output</summary>
+                <pre style="background:#f0f0f0; padding:12px; border-radius:4px; white-space:pre-wrap;"># 1-Day Marathon Endurance Training Meal Plan
+
+## Daily Calorie Target
+- BMR (Mifflin-St Jeor): 10(58) + 6.25(165) - 5(28) - 161 = 1,353 kcal
+- TDEE (high activity x1.725 for marathon training): 2,334 kcal
+- Surplus (+200 kcal for recovery): **2,534 kcal/day**
+
+*Note: Calorie surplus is modest as the athlete is already in a high training volume. Focus is on fueling endurance performance rather than building muscle.*
+
+## Macronutrient Breakdown
+| Macro | Grams | Calories | % |
+|-------|-------|----------|---|
+| Protein | 95g | 380 kcal | 15% |
+| Carbs | 365g | 1,460 kcal | 58% |
+| Fat | 70g | 630 kcal | 25% |
+| **Total** | | **2,470 kcal** | |
+
+*Carbohydrate-heavy ratio is intentional for endurance athletes; protein supports recovery without excess.*
+
+## Meal Plan
+
+**Meal 1 - Early Morning Breakfast (6:00 AM - Pre-Long Run)**
+- Oatmeal (dry): 80g
+- Banana: 1 large (135g)
+- Almond milk: 240ml
+- Maple syrup: 15g
+- Ground flaxseed: 10g
+- **Macros: P: 8g | C: 95g | F: 7g | 460 kcal**
+
+**Meal 2 - Mid-Morning Snack (9:30 AM - Post-Long Run)**
+- Greek yogurt (non-fat): 200g
+- Granola (low-fat): 40g
+- Blueberries: 100g
+- Honey: 20g
+- **Macros: P: 20g | C: 75g | F: 3g | 395 kcal**
+
+**Meal 3 - Lunch (12:30 PM)**
+- Lentil and vegetable curry (cooked): 400g
+  - Red lentils (dry weight cooked): 100g
+  - Chickpeas (cooked): 80g
+  - Sweet potato: 120g
+  - Spinach: 60g
+  - Coconut milk (light): 40ml
+- Basmati rice (cooked): 200g
+- Olive oil: 8g
+- **Macros: P: 22g | C: 110g | F: 10g | 605 kcal**
+
+**Meal 4 - Afternoon Pre-Training Snack (3:00 PM)**
+- Whole wheat bread: 60g (2 slices)
+- Peanut butter: 25g
+- Apple: 1 medium (180g)
+- **Macros: P: 12g | C: 60g | F: 11g | 395 kcal**
+
+**Meal 5 - Dinner (7:00 PM - Post-Training)**
+- Tofu (firm, grilled): 180g
+- Quinoa (cooked): 150g
+- Roasted vegetables (broccoli, bell pepper, zucchini): 250g
+- Tahini dressing: 15g
+- **Macros: P: 20g | C: 50g | F: 12g | 420 kcal**
+
+**Meal 6 - Evening Recovery Drink (9:30 PM)**
+- Plant-based protein powder (pea/rice blend): 30g
+- Banana: 1 medium (120g)
+- Almond butter: 15g
+- Almond milk: 240ml
+- **Macros: P: 23g | C: 35g | F: 10g | 325 kcal**
+
+---
+
+## Daily Total Verification
+
+| Macro | Target | Actual | Variance |
+|-------|--------|--------|----------|
+|</pre>
+            </details>
+        </div>
+        
+        <div style="border:1px solid #ddd; border-radius:8px; padding:20px; margin:16px 0; background:#fafafa;">
+            <h3>Test Case 3 <span style="background:#4caf50; color:white; padding:4px 12px; border-radius:12px; font-size:14px;">Score: 8/10</span></h3>
+            <h4>Inputs:</h4>
+            <pre style="background:#f0f0f0; padding:12px; border-radius:4px;">{
+  &quot;height&quot;: &quot;188&quot;,
+  &quot;weight&quot;: &quot;82&quot;,
+  &quot;goal&quot;: &quot;Reduce body fat while maintaining strength&quot;,
+  &quot;restrictions&quot;: &quot;Gluten-free, dairy-free&quot;
+}</pre>
+            <h4>Reasoning:</h4>
+            <p>The output demonstrates strong technical execution with proper caloric deficit calculation, appropriate macro distribution for body recomposition (high protein at 2.5g/kg), and meticulous meal construction. All meals respect dietary restrictions and include realistic whole foods with specific timing. However, the assumption of age without notation, the meaningful variance in carbohydrate delivery, and absence of contextual guidance (hydration, flexibility, training sync) prevent this from being exceptional. The plan is immediately actionable and accurate enough for practical use, but could be more robust with these refinements.</p>
+            <details>
+                <summary style="cursor:pointer; font-weight:bold; padding:8px 0;">Click to view full output</summary>
+                <pre style="background:#f0f0f0; padding:12px; border-radius:4px; white-space:pre-wrap;"># 1-Day Fat Loss Meal Plan (Gluten-Free, Dairy-Free)
+
+## Daily Calorie Target
+- BMR (Mifflin-St Jeor): 10(82) + 6.25(188) - 5(30) - 5 = 1,948 kcal
+- TDEE (moderate activity x1.55): 3,019 kcal
+- Deficit (-400 kcal): **2,619 kcal/day**
+
+*Note: A 400 kcal deficit provides ~0.4kg fat loss per week while maintaining strength with adequate protein intake.*
+
+## Macronutrient Breakdown
+| Macro | Grams | Calories | % |
+|-------|-------|----------|---|
+| Protein | 205g | 820 kcal | 31% |
+| Carbs | 280g | 1,120 kcal | 43% |
+| Fat | 73g | 657 kcal | 25% |
+| **Total** | | **2,597 kcal** | |
+
+*Elevated protein (2.5g/kg) supports muscle retention during caloric deficit. Moderate carbs preserve training performance.*
+
+## Meal Plan
+
+**Meal 1 - Breakfast (7:00 AM)**
+- Eggs (whole): 4 (200g)
+- Egg whites: 200ml
+- Rice cakes (brown rice): 2 (40g)
+- Almond butter: 15g
+- Blueberries: 100g
+- **Macros: P: 42g | C: 32g | F: 18g | 476 kcal**
+
+**Meal 2 - Mid-Morning Snack (10:00 AM)**
+- Beef jerky (grass-fed, no additives): 50g
+- Banana: 1 medium (120g)
+- Almonds (raw): 25g
+- **Macros: P: 20g | C: 28g | F: 10g | 290 kcal**
+
+**Meal 3 - Lunch (1:00 PM)**
+- Chicken breast (skinless, grilled): 250g
+- Sweet potato (baked): 200g
+- Spinach (raw): 150g
+- Coconut oil: 8g
+- **Macros: P: 58g | C: 50g | F: 12g | 538 kcal**
+
+**Meal 4 - Pre-Workout (4:00 PM)**
+- Salmon fillet (grilled): 180g
+- White rice (cooked): 150g
+- Green beans (steamed): 180g
+- Olive oil: 6g
+- **Macros: P: 42g | C: 55g | F: 15g | 580 kcal**
+
+**Meal 5 - Dinner (7:30 PM)**
+- Turkey breast (ground, 93/7): 220g
+- Broccoli (steamed): 250g
+- Quinoa (cooked): 100g
+- Avocado: 60g
+- **Macros: P: 48g | C: 40g | F: 12g | 500 kcal**
+
+**Meal 6 - Evening Snack (10:00 PM)**
+- Pumpkin seeds (raw): 30g
+- Pear: 1 medium (180g)
+- Macadamia nuts: 15g
+- **Macros: P: 8g | C: 35g | F: 10g | 265 kcal**
+
+## Daily Total Verification
+
+| Metric | Target | Actual | Variance |
+|--------|--------|--------|----------|
+| **Calories** | 2,619 | 2,649 | +30 kcal |
+| **Protein** | 205g | 218g | +13g |
+| **Carbs** | 280g | 240g | -40g |
+| **Fat** | 73g | 77g | +4g |
+
+✓ **All portions specified</pre>
+            </details>
+        </div>
+        
+</body>
+</html>
